@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Default SEO (overridden per page via react-helmet-async) -->
+    <title>NovaSites — Modern Websites for Growing Businesses</title>
+    <meta name="description" content="NovaSites builds high-converting websites for small businesses. Starter from ₹5,999. Get yours today." />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="NovaSites — Modern Websites for Growing Businesses" />
+    <meta property="og:description" content="Professional websites for gyms, salons, clinics and more. Starting at ₹5,999." />
+    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:type" content="website" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- ═══════════════════════════════════════════════════════
+         STEP 1: Replace G-XXXXXXXXXX with your GA4 Measurement ID
+         Get it from: analytics.google.com → Admin → Data Streams
+         ═══════════════════════════════════════════════════════ -->
+    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script> -->
+
+    <!-- ═══════════════════════════════════════════════════════
+         STEP 2: Replace XXXXXXXXXXXXXXXX with your Meta Pixel ID
+         Get it from: business.facebook.com → Events Manager
+         Only needed if you plan to run Facebook/Instagram ads
+         ═══════════════════════════════════════════════════════ -->
+    <!-- <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', 'XXXXXXXXXXXXXXXX');
+      fbq('track', 'PageView');
+    </script> -->
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

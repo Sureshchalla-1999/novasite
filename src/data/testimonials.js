@@ -1,0 +1,32 @@
+export const testimonials = [
+  {
+    id: 1,
+    name: 'Rajesh Kumar',
+    role: 'Owner',
+    business: 'FitZone Gym',
+    avatar: 'RK',
+    rating: 5,
+    text: 'NovaSites built our gym website in just 5 days and it looks amazing. We started getting calls from the very first week. Very professional team!',
+    package: 'Growth',
+  },
+  {
+    id: 2,
+    name: 'Priya Sharma',
+    role: 'Founder',
+    business: 'Glow Salon',
+    avatar: 'PS',
+    rating: 5,
+    text: 'I was worried about the cost but the Growth package was totally worth it. My WhatsApp is now buzzing with appointment requests. Highly recommend!',
+    package: 'Growth',
+  },
+  {
+    id: 3,
+    name: 'Dr. Anil Mehta',
+    role: 'Doctor',
+    business: 'CarePlus Clinic',
+    avatar: 'AM',
+    rating: 5,
+    text: 'The website looks very credible and professional. Patients often mention they found us on Google. The SEO setup they did is really working.',
+    package: 'Pro',
+  },
+]
